@@ -1,0 +1,9 @@
+Phan 1 - Phan tich ngan gon
+
+Spring Boot co mot bo cau hinh mac dinh (default properties) de ung dung co the chay ngay ma khong can khai bao tu dau. Khi minh dat cau hinh trong application.properties hoac application.yml, gia tri tu project se uu tien hon gia tri mac dinh.
+
+Danh sach day du cac thuoc tinh cau hinh co the xem tai:
+1) Trang tai lieu chinh thuc cua Spring Boot, muc "Application Properties" (Common Application Properties).
+2) Metadata trong IDE (go ten thuoc tinh nhu server.port, IDE se goi y mo ta).
+3) Source code/tai lieu spring-boot-autoconfigure neu can dao sau cach cau hinh duoc nap.
+
